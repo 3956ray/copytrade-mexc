@@ -1,0 +1,19 @@
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.crt
+
+# Dependencies and build outputs
+node_modules/
+dist/
+coverage/
+*.log
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
